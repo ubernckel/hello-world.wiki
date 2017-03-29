@@ -1,3 +1,3 @@
 Welcome to the hello-world wiki!
 
-Tästä raporttiin
+Tästä [IT-PRO-raportti](IT-PRO-raportti)
