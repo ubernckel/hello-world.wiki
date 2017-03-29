@@ -1,4 +1,4 @@
-Back to home
+Back to [Home](Home)
 
 
 **kotiläksy 29.3.2017**
@@ -6,5 +6,12 @@ Back to home
 b) Messut. Kirjoita lyhyt analyyttinen ja vertaileva arvio jostain tuotteesta, esityksestä tai yrityksestä IT PRO -messuilla.
 
 
-Lähdin IT Pro messuille IT-ammattilaiseksi rekisteröityneenä vierailijana oppitunnin jälkeen. Tuumailin matkalla, että voisiko tuolla törmätä kenties johonkin palvelinten hallintaan liittyvään esitykseen tai tuotteeseen. Pilvitarjoajista voisi löytyäkin jotain...
+Lähdin IT Pro messuille IT-ammattilaiseksi rekisteröityneenä vierailijana oppitunnin jälkeen. Läksynä oli tehdä raporttia messuannista ja käyttää mahdollisuus hyväksi verkostoitumisen osalta myös. Tuumailin matkalla, että voisiko tuolla törmätä kenties johonkin palvelinten hallintaan liittyvään esitykseen tai tuotteeseen. Pilvitarjoajista voisi kenties löytyäkin jotain...
 
+Törmäsinpä kollegaani kierrellessäni messuhallia, vaihdoimme kuulumisia. Verkostoituminen **- Check**. Pian Löysin itseni messualueen perältä valmistavan ja prosessiteollisuuden toimijoiden keskeltä. Tuli orpo olo. Ympärillä oli jos jonkinlaista 3D printtaajaa ja valmistavan teollisuuden robottien ohjelmoimisratkaisuja. Yhdellä seminaarilavalla puhuttiin lisätystä todellisuudesta versus virtuaalitodellisuudesta. Jäin kuuntelemaan esityksen. Esiintyjä kertoi lisätyn todellisuuden, augmented reality (AR), sovelluskohteista ja tulevaisuuden mahdollisuuksista. En oikein niellyt esitystä. En sano, että olisin kovin perehtynyt AR-trendistä, tai että olisin kyseiseen hypeen oikein mukaan lähtenytkään, mutta eipä tämä esitys mieltäni vielä paljoa muuttanutkaan. Jatkoin matkaa läpi messuhallin.
+
+Sitten tuli VMwaren ja MagicCloudin kojut/standit. Jäin rupattelemaan konesaleista, käyttöpalveluista ja pilvestä yleensä. Vedin päivän teeman keskusteluun. Visioin kojun herralle IaC-konseptia sillä tapaa kuin sen itse nyt ymmärrän. (Tämänpäiväinen oppitunti ei siis ollut ensimmäinen kerta kun kuulin Infrastructure as a Code -käsitteestä.) En tiedä sattuiko standille juuri joku joka ei asiaa tuntenut, mutta selvästi meni keskitetyn hallinnan ajatus häneltä kokonaan ohi. 
+
+Jälkeenpäin kun asiaa ajattelin, ei tuo IaC ole välttämättä ensimmäinen asia mitä perinteisen konesalin tarjoaja haluaa tuoda esille tai markkinoida. Miksi? No itse näen asian niin, että perinteisen konesalin - vaikka se konesali 'pilvenä' markkinoitaisiinkin - liiketoimintamalli tai liiketoiminnan 'syömähammas' varmasti perustuu henkilötyön laskuttamiseen. Oman kokemukseni mukaan kaikki palveluiden, palvelinten ja miksei sovellustenkin valvonta, päivystys ja päivitys, muutokset ja konfiguraationhallinta ovat varmasti työllistäneet konesalitoimittajaa. Ja tuosta työstä saadaan lähettää palvelun tilaajalle mehukkaita laskuja. Valvonta on jakautunut eri toimittajiin: verkkolaitteet valvotaan tuolla softalla ja palvelimet toisella. Sovelluskonfiguraatio (kaikkine historiallisine muutoksineen) on piilossa asiakkaan ja/tai toimittajan tikettijärjestelmässä tai herraties sähköposteissa. Kaiken tämän ylläpitäminen ja säilöminen tekee asiakkaan toimittajasta riippuvaiseksi. Ei varmasti tule joka viikko tai edes kuukausi mieleen, että asiakas voisi vaihtaa konesalitoimittajaa. Se siirtotyö saada toimiva teknologiapino uuteen saliin uuden toimittajan hallinnoimaksi on vaan aikamoinen mammutti.
+
+Jos taas tällaisessa ympäristössä infra ja sovellukset konfiguroidaan ja hallitaan keskitetysti yhdellä työkalulla niin konesalin, palvelinten, verkkolaitteiden ja järjestelmien määrittely on melkoisen yksinkertaista: kun konesalin määrittelypalaverissa kysytään että no mitäs sinne tarvitaan? Vastaus kuuluisi: katso versionhallinnasta. Ei laitevalmistajariippuvaisia konfiguraatioiden migrointeja, ei yksittäisten palvelinten käsin konfigurointia tai moninkertaista työtä kun perustetaan ensin testiympäristö ja samanlainen mutta erillinen työ, kun perustetaan tuotantoympäristö - nehän pitää olla aika lailla identtiset? 
