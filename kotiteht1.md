@@ -1,12 +1,12 @@
 # Kotitehtävä h1.
 
-**Tehtävänanto:**
+## Tehtävänanto:
 a) Kaksi resurssia. Tee ja testaa moduli, joka käyttää ainakin kahta eri resurssia (esim. file ja package).
 
-**Tulokset / Raportti**
-Heti alkuun pahoittelut karmeasta ulkonäöstä. Raportin kirjoittaminen GitHubiin ei ollutkaan niin helppoa kuin sitä aluksi luuli.
+##Tulokset / Raportti
+Heti alkuun pahoittelut karmeasta ulkonäöstä. Raportin kirjoittaminen GitHubiin ei ollutkaan niin helppoa kuin sitä aluksi luuli
 
-**Stepit**
+##Stepit
 Avataan terminaali.
 
 
