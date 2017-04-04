@@ -1,10 +1,14 @@
 Kotitehtävä h1.
 
+**Tehtävänanto:**
 a) Kaksi resurssia. Tee ja testaa moduli, joka käyttää ainakin kahta eri resurssia (esim. file ja package).
 
-Ensteks avataan Terminaali
+**Tulokset / Raportti**
+Heti alkuun pahoittelut karmeasta ulkonäöstä. Raportin kirjoittaminen GitHubiin ei ollutkaan niin helppoa kuin sitä aluksi luuli.
 
-cd /etc/
+**Stepit**
+Avataan terminaali.
+
 
 toni@xubuntu64:~$ cd /etc/puppet/modules/
 toni@xubuntu64:/etc/puppet/modules$ ls
