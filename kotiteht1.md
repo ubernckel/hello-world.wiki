@@ -4,7 +4,7 @@
 a) Kaksi resurssia. Tee ja testaa moduli, joka käyttää ainakin kahta eri resurssia (esim. file ja package).
 
 ## Tulokset / Raportti
-Heti alkuun pahoittelut karmeasta ulkonäöstä. Raportin kirjoittaminen GitHubiin ei ollutkaan niin helppoa kuin sitä aluksi luuli
+Heti alkuun pahoittelut karmeasta ulkonäöstä. Raportin kirjoittaminen GitHubiin ei ollutkaan niin helppoa kuin sitä aluksi luuli. Tänä iltana mennyt enemmän aikaa GitHubin opettelussa kuin itse kotitehtävän teossa.
 
 ## Stepit
 Avataan terminaali.
