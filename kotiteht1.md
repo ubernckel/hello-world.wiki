@@ -64,3 +64,13 @@ toni@xubuntu64:/etc/puppet/modules/homework/manifests$
 
 
 
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ sudo nano init.pp 
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ puppet apply -e homework
+Error: Could not parse for environment production: Syntax error at end of file at line 1 on node xubuntu64.bb.dnainternet.fi
+Error: Could not parse for environment production: Syntax error at end of file at line 1 on node xubuntu64.bb.dnainternet.fi
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ 
+
+
+
+
+
