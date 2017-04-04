@@ -1,4 +1,6 @@
-Kotitehtävä
+Kotitehtävä h1.
 
-Tee uusi moduuli
+a) Kaksi resurssia. Tee ja testaa moduli, joka käyttää ainakin kahta eri resurssia (esim. file ja package).
+
+
 
