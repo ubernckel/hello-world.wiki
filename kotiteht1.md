@@ -37,3 +37,30 @@ toni@xubuntu64:/etc/puppet/modules$ sudo mkdir homework
 toni@xubuntu64:/etc/puppet/modules$ ls
 hellotoni  homework  uusimoduli
 toni@xubuntu64:/etc/puppet/modules$ 
+
+
+
+toni@xubuntu64:/etc/puppet/modules$ cd homework/
+toni@xubuntu64:/etc/puppet/modules/homework$ pwd
+/etc/puppet/modules/homework
+toni@xubuntu64:/etc/puppet/modules/homework$ mkdir manifests
+mkdir: cannot create directory ‘manifests’: Permission denied
+toni@xubuntu64:/etc/puppet/modules/homework$ sudo mkdir manifests
+[sudo] password for toni: 
+toni@xubuntu64:/etc/puppet/modules/homework$ ls
+manifests
+toni@xubuntu64:/etc/puppet/modules/homework$ cd manifests/
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ ls
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ sudo nano init.pp
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ ls
+init.pp
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ ls -la
+total 12
+drwxr-xr-x 2 root root 4096 huhti  4 23:00 .
+drwxr-xr-x 3 root root 4096 huhti  4 23:00 ..
+-rw-r--r-- 1 root root   21 huhti  4 23:00 init.pp
+toni@xubuntu64:/etc/puppet/modules/homework/manifests$ 
+
+
+
+
