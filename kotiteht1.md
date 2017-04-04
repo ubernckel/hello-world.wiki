@@ -3,10 +3,10 @@
 ## Tehtävänanto:
 a) Kaksi resurssia. Tee ja testaa moduli, joka käyttää ainakin kahta eri resurssia (esim. file ja package).
 
-##Tulokset / Raportti
+## Tulokset / Raportti
 Heti alkuun pahoittelut karmeasta ulkonäöstä. Raportin kirjoittaminen GitHubiin ei ollutkaan niin helppoa kuin sitä aluksi luuli
 
-##Stepit
+## Stepit
 Avataan terminaali.
 
 
@@ -75,6 +75,7 @@ Error: Could not parse for environment production: Syntax error at end of file a
 toni@xubuntu64:/etc/puppet/modules/homework/manifests$ 
 
 
-
+## Lopputulos
+Eihän tämä vielä toimi. Syntaksiterroria tulee.
 
 
