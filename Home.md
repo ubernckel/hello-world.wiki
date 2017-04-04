@@ -2,5 +2,5 @@ Welcome to the hello-world wiki!
 
 Tästä [IT-PRO-raportti](IT-PRO-raportti)
 
-Ja tästä kotitehtävään 
+Ja tästä [kotitehtävään](kotiteht1)
 
